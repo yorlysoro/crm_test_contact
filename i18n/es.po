@@ -1,0 +1,94 @@
+# Translation of crm_test_contact to Spanish
+msgid ""
+msgstr ""
+"Project-Id-Version: crm_test_contact 1.0\n"
+"POT-Creation-Date: 2025-08-12 00:00+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: crm_test_contact
+#: model_terms:ir.ui.view,arch_db:crm_test_contact.view_crm_lead_form_inherit_test_contact
+msgid "Approve Lead"
+msgstr "Aprobar Lead"
+
+#. module: crm_test_contact
+#: model_terms:ir.ui.view,arch_db:crm_test_contact.view_crm_lead_form_inherit_test_contact
+msgid "Additional Information"
+msgstr "Información adicional"
+
+#. module: crm_test_contact
+#: model_terms:ir.ui.view,arch_db:crm_test_contact.view_crm_lead_form_inherit_test_contact
+msgid "Installation and Contract"
+msgstr "Instalación y Contrato"
+
+#. module: crm_test_contact
+#: model_terms:ir.ui.view,arch_db:crm_test_contact.view_crm_lead_form_inherit_test_contact
+msgid "Support"
+msgstr "Soporte"
+
+#. module: crm_test_contact
+#: model:ir.model.fields,field_description:crm_test_contact.field_crm_lead__x_lead_category
+msgid "Lead Category"
+msgstr "Categoría de Lead"
+
+#. module: crm_test_contact
+#: model:ir.model.fields,field_description:crm_test_contact.field_crm_lead__x_delivery_deadline
+msgid "Processing Deadline"
+msgstr "Fecha límite de procesamiento"
+
+#. module: crm_test_contact
+#: model:ir.model.fields,field_description:crm_test_contact.field_crm_lead__x_approved_by
+msgid "Approved By"
+msgstr "Aprobado por"
+
+#. module: crm_test_contact
+#: model:ir.model.fields,field_description:crm_test_contact.field_crm_lead__x_approved_date
+msgid "Approval Date"
+msgstr "Fecha de Aprobación"
+
+#. module: crm_test_contact
+#: model:ir.model.fields,field_description:crm_test_contact.field_crm_lead__x_duration_since_approved
+msgid "Duration Since Approval (days)"
+msgstr "Duración desde la aprobación (días)"
+
+#. module: crm_test_contact
+#: model:ir.model.fields,field_description:crm_test_contact.field_crm_lead__x_installation_required
+msgid "Installation Required"
+msgstr "Instalación Requerida"
+
+#. module: crm_test_contact
+#: model:ir.model.fields,field_description:crm_test_contact.field_crm_lead__x_installation_date
+msgid "Installation Date"
+msgstr "Fecha de Instalación"
+
+#. module: crm_test_contact
+#: model:ir.model.fields,field_description:crm_test_contact.field_crm_lead__x_contract_reference
+msgid "Contract Reference"
+msgstr "Referencia de Contrato"
+
+#. module: crm_test_contact
+#: model:ir.model.fields,field_description:crm_test_contact.field_crm_lead__x_support_required
+msgid "Support Required"
+msgstr "Requiere Soporte"
+
+#. module: crm_test_contact
+#: model:ir.model.fields.selection,name:crm_test_contact.selection__crm_lead__x_lead_category__residential
+msgid "Residential"
+msgstr "Residencial"
+
+#. module: crm_test_contact
+#: model:ir.model.fields.selection,name:crm_test_contact.selection__crm_lead__x_lead_category__business
+msgid "Business"
+msgstr "Empresarial"
+
+#. module: crm_test_contact
+#: model:ir.model.fields.selection,name:crm_test_contact.selection__crm_lead__x_lead_category__government
+msgid "Government"
+msgstr "Gubernamental"
+
+#. module: crm_test_contact
+#: model:ir.model,name:crm_test_contact.model_crm_lead
+msgid "Lead/Opportunity"
+msgstr "Lead/Oportunidad"

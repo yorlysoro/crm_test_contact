@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_crm_lead_form_inherit_test_contact" model="ir.ui.view">
+        <field name="name">crm.lead.form.inherit.test.contact</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.crm_lead_view_form"/>
+        <field name="arch" type="xml">
+            <!-- Approve lead button -->
+            <xpath expr="//form/header" position="inside">
+                <button name="action_approve_lead" type="object" string="Approve Lead" class="btn-primary" 
+                    invisible="x_approved_by != False and x_approved_date != False"
+                    />
+            </xpath>
+            <xpath expr="//form/sheet/notebook/page[@name='lead']" position="inside">
+                <group>
+                    <group string="Additional Information">
+                        <field name="x_lead_category"/>
+                        <field name="x_delivery_deadline"/>
+                        <field name="x_approved_by" readonly="1"/>
+                        <field name="x_approved_date" readonly="1"/>
+                        <field name="x_duration_since_approved" readonly="1"/>
+                    </group>
+                    <group string="Installation and Contract" col="2">
+                        <field name="x_installation_required"/>
+                        <field name="x_installation_date"/>
+                        <field name="x_contract_reference"/>
+                    </group>
+                </group>
+                <group string="Support">
+                    <field name="x_support_required"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

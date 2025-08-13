@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<record id="crm_lead_demo_1" model="crm.lead">
+		<field name="name">Oportunidad Residencial</field>
+		<field name="partner_name">Juan Pérez</field>
+		<field name="email_from">juan.perez@example.com</field>
+		<field name="phone">+584121234567</field>
+		<field name="type">opportunity</field>
+		<field name="stage_id" ref="crm.stage_lead1"/>
+		<field name="user_id" ref="base.user_admin"/>
+		<field name="priority">2</field>
+		<field name="expected_revenue">10000</field>
+		<field name="date_deadline">2025-09-10</field>
+		<field name="description">Oportunidad residencial para instalación de servicios básicos.</field>
+		<field name="x_lead_category">residential</field>
+		<field name="x_delivery_deadline">2025-09-01</field>
+		<field name="x_approved_by" ref="base.user_admin"/>
+		<field name="x_approved_date">2025-08-10</field>
+		<field name="x_installation_required">1</field>
+		<field name="x_installation_date">2025-09-05</field>
+		<field name="x_contract_reference">CONTRATO-RES-001</field>
+		<field name="x_support_required">0</field>
+	</record>
+	<record id="crm_lead_demo_2" model="crm.lead">
+		<field name="name">Oportunidad Empresarial</field>
+		<field name="partner_name">Empresa XYZ</field>
+		<field name="email_from">contacto@xyz.com</field>
+		<field name="phone">+584129876543</field>
+		<field name="type">opportunity</field>
+		<field name="stage_id" ref="crm.stage_lead2"/>
+		<field name="user_id" ref="base.user_admin"/>
+		<field name="priority">3</field>
+		<field name="expected_revenue">50000</field>
+		<field name="date_deadline">2025-09-20</field>
+		<field name="description">Oportunidad empresarial para contrato de servicios avanzados.</field>
+		<field name="x_lead_category">business</field>
+		<field name="x_delivery_deadline">2025-09-15</field>
+		<field name="x_approved_by" ref="base.user_admin"/>
+		<field name="x_approved_date">2025-08-11</field>
+		<field name="x_installation_required">0</field>
+		<field name="x_contract_reference">CONTRATO-EMP-002</field>
+		<field name="x_support_required">1</field>
+	</record>
+</odoo>
